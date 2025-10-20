@@ -36,7 +36,7 @@ Develop a regression-based machine learning model to accurately predict incoming
 | Linear Regression | Linear |
 | Decision Tree Regressor | Tree-based |
 | Random Forest Regressor | Ensemble |
-| Gradient Boosting Regressor | Ensemble (Boosting) ✅ Best |
+| Gradient Boosting Regressor | Ensemble (Boosting)- Best |
 
 ## 7. Best Model
 - **Gradient Boosting Regressor**  
