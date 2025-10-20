@@ -9,7 +9,7 @@ This work was completed during my **3-month internship at Kathmandu Upatyaka Kha
 Develop a regression-based machine learning model to accurately predict incoming turbidity using historical water quality parameters from the Melamchi River.
 
 ## 3. Dataset
-- **Source:** Melamchi River data used by KUKL  
+- **Source:** Melamchi River data used by KUKL(Due to confidentiality the dataset is not shared here)  
 - **Duration:** One Nepali fiscal year (Baisakh – Chaitra 2081)  
 - **Target:** Turbidity (NTU)  
 - **Features:**  
